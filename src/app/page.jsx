@@ -224,7 +224,7 @@ export default function Home() {
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             <Link href="/facilities">
-              <div className="bg-(--color-accent) text-(--color-primary) rounded-lg overflow-hidden shadow-md hover:shadow-xl transition transform hover:-translate-y-1 cursor-pointer">
+              <div className="bg-(--color-accent) text-(--color-primary) rounded-lg overflow-hidden shadow-md hover:shadow-xl transition transform hover:-translate-y-1 cursor-pointer h-full">
                 <img
                   src="/lab.webp"
                   alt="Science Labs"
@@ -240,9 +240,9 @@ export default function Home() {
             </Link>
 
             <Link href="/facilities">
-              <div className="bg-(--color-accent) text-(--color-primary) rounded-lg overflow-hidden shadow-md hover:shadow-xl transition transform hover:-translate-y-1 cursor-pointer">
+              <div className="bg-(--color-accent) text-(--color-primary) rounded-lg overflow-hidden shadow-md hover:shadow-xl transition transform hover:-translate-y-1 cursor-pointer h-full">
                 <img
-                  src="/ground.webp"
+                  src="/sports-ground.webp"
                   alt="Sports Ground"
                   className="w-full h-48 object-cover"
                 />
@@ -256,7 +256,7 @@ export default function Home() {
             </Link>
 
             <Link href="/facilities">
-              <div className="bg-(--color-accent) text-(--color-primary) rounded-lg overflow-hidden shadow-md hover:shadow-xl transition transform hover:-translate-y-1 cursor-pointer">
+              <div className="bg-(--color-accent) text-(--color-primary) rounded-lg overflow-hidden shadow-md hover:shadow-xl transition transform hover:-translate-y-1 cursor-pointer h-full">
                 <img
                   src="/library.webp"
                   alt="Library"

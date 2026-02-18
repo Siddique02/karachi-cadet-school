@@ -10,7 +10,7 @@ const facilitiesList = [
   {
     title: "Sports Grounds",
     description: "Well-maintained playgrounds for cricket, football, athletics, and other sports activities.",
-    image: "/ground.webp",
+    image: "/sports-ground.webp",
   },
   {
     title: "Library",
@@ -57,8 +57,8 @@ export default function FacilitiesPage() {
                 <Image
                   src={facility.image}
                   alt={facility.title}
-                  fill
                   className="object-cover"
+                  fill
                 />
               </div>
 

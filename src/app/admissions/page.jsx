@@ -1,3 +1,7 @@
+"use client";
+
+import { useState } from "react";
+
 const ADMISSION_STEPS = [
   "Submit Application",
   "Written Test",
@@ -35,6 +39,16 @@ const FORM_FIELDS = [
 ];
 
 export default function AdmissionsPage() {
+  const [showToast, setShowToast] = useState(false);
+
+  const handleSubmit = (e) => {
+    e.preventDefault();
+
+    setShowToast(true);
+    setTimeout(() => setShowToast(false), 3000);
+  };
+
+
   return (
     <main className="max-w-7xl mx-auto px-6 py-28">
 
@@ -129,7 +143,9 @@ export default function AdmissionsPage() {
           Admission Form
         </h2>
 
-        <form className="max-w-2xl mx-auto space-y-6">
+        <form 
+        onSubmit={handleSubmit}
+        className="max-w-2xl mx-auto space-y-6">
 
           {FORM_FIELDS.map((field, i) => (
             <div key={i}>
@@ -170,6 +186,19 @@ export default function AdmissionsPage() {
 
         </form>
       </section>
+
+      {showToast && (
+        <div
+          className={`
+            fixed bottom-0 left-1/2 -translate-x-1/2
+            bg-green-600 text-white px-6 py-3 rounded-lg
+            transition-transform duration-500 ease-in-out
+            ${showToast ? "-translate-y-5" : "translate-y-full"}
+          `}
+        >
+          ✅ Form submitted successfully!
+        </div>
+      )}
 
     </main>
   );
